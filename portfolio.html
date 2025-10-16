@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Zain Tech</title>
+  <meta name="description" content="Portfolio — case studies." />
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Zain Tech</a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link active">Portfolio</a>
+        <a href="contact.html" class="nav-link cta">Contact</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="reveal">Portfolio / Case studies</h1>
+        <p class="muted reveal delay-1">Selected anonymized projects and outcomes.</p>
+
+        <div class="portfolio-grid mt-4">
+          <figure class="portfolio-item reveal delay-2">
+            <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=1200&q=60&auto=format&fit=crop" alt="project image">
+            <figcaption>
+              <strong>FinTech Web App</strong>
+              <span class="muted small">Findings prioritised and fixes validated</span>
+            </figcaption>
+          </figure>
+
+          <figure class="portfolio-item reveal delay-3">
+            <img src="https://images.unsplash.com/photo-1508385082359-f2df2e4c3a9b?w=1200&q=60&auto=format&fit=crop" alt="project image">
+            <figcaption>
+              <strong>Ecommerce Platform</strong>
+              <span class="muted small">Networking and VAPT </span>
+            </figcaption>
+          </figure>
+
+          <figure class="portfolio-item reveal delay-4">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=60&auto=format&fit=crop" alt="project image">
+            <figcaption>
+              <strong>Cloud Migration Audit</strong>
+              <span class="muted small">IAM & config fixes</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="mt-6 reveal delay-5">
+          <a class="btn" href="contact.html">Talk to us about your project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>Zain Tech</strong><p class="muted">Lagos,  Nigeria• © <span id="year-4"></span></p></div>
+      <div class="footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+    </div>
+  </footer>
+</body>
+</html>

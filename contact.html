@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Zain Tech</title>
+  <meta name="description" content="Contact Zain Tech for security testing and consulting." />
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Zain Tech</a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="contact.html" class="nav-link active cta">Contact</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <h1>Contact us</h1>
+          <p class="muted">Tell us about your project and we'll reply within 48 hours. For urgent matters, call the number below.</p>
+
+          <div class="contact-info mt-4">
+            <p><strong>Phone:</strong> +234 916 768 7693</p>
+            <p><strong>Email:</strong> zainnytech101@gmail.com</p>
+            <p><strong>Location:</strong> Lagos, Nigeria</p>
+          </div>
+        </div>
+
+        <form id="contact-form" class="card reveal delay-1" action="#" novalidate>
+          <label>
+            <span class="label-text">Name</span>
+            <input type="text" name="Zain" required placeholder="Your full name">
+          </label>
+
+          <label>
+            <span class="label-text">Email</span>
+            <input type="email" name="email" required placeholder="example@gmail.com">
+          </label>
+
+          <label>
+            <span class="label-text">Company / Project</span>
+            <input type="text" name="Zain Tech" placeholder="Optional">
+          </label>
+
+          <label>
+            <span class="label-text">Message</span>
+            <textarea name="message" rows="5" required placeholder="Brief description of the project"></textarea>
+          </label>
+
+          <div class="form-row">
+            <button class="btn" type="submit">Send message</button>
+            <div id="form-status" class="muted small"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>Zain Tech</strong><p class="muted">Lagos, Nigeria • © <span id="year-5"></span></p></div>
+      <div class="footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+    </div>
+  </footer>
+</body>
+</html>
